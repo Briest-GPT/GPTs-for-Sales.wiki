@@ -1,1 +1,1 @@
-Welcome to the GPTs-for-Sales wiki!
+**Here to provide you free links to GPTs and related content with a focus on sales and enablement**
